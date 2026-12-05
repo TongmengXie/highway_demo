@@ -1,0 +1,15 @@
+{
+  "source": "results/pilot-revised",
+  "checkpoints": [
+    180,
+    600
+  ],
+  "commonality": "Paterson et al. equations 2\u20133, positive penultimate ReLU, predicted class at scoring",
+  "commonality_reference": "in-sample activations and true scripted labels from all training rows",
+  "threshold": "10th percentile of training episode-start commonality or 90th of start-state kNN distance, inclusive",
+  "independence_unit": "episode start for all summary comparisons, complete train-frame scores also retained",
+  "knn": "mean five closest train frames in train-standardised ego speed, gap and relative speed, exclude same episode",
+  "outcomes": "archived episode collision at the scored checkpoint, or action-dependent collision mask on hazard bank",
+  "dataset_distances": "64 start states per set, 32 subsamples; train-standardised initial gap, closing and lead speed",
+  "scope": "exploratory measurement check, separate from the BIF experiment"
+}

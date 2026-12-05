@@ -1,0 +1,34 @@
+{
+  "train_examples": 384,
+  "action_counts": [
+    32,
+    78,
+    32,
+    102,
+    140
+  ],
+  "trainable_parameters": {
+    "mlp": 7237,
+    "vehicle_attention": 29893
+  },
+  "test": {
+    "scripted_teacher": {
+      "n": 48,
+      "collisions": 41,
+      "passes": 7,
+      "mean_progress": 235.8489730807651
+    },
+    "mlp": {
+      "n": 48,
+      "collisions": 48,
+      "passes": 0,
+      "mean_progress": 210.05421734281927
+    },
+    "vehicle_attention": {
+      "n": 48,
+      "collisions": 33,
+      "passes": 15,
+      "mean_progress": 298.5120941450796
+    }
+  }
+}

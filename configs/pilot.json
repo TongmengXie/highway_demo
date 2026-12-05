@@ -1,0 +1,69 @@
+{
+  "seed": 41,
+  "episodes": {
+    "train": 128,
+    "hazard": 64,
+    "id": 64,
+    "ood": 96
+  },
+  "seed_start": {
+    "train": 1000,
+    "hazard": 2000,
+    "id": 3000,
+    "ood": 4000
+  },
+  "id_ranges": {
+    "gap": [
+      22,
+      44
+    ],
+    "closing": [
+      2,
+      8
+    ]
+  },
+  "ood_ranges": {
+    "gap": [
+      13,
+      21.5
+    ],
+    "closing": [
+      8.5,
+      11
+    ]
+  },
+  "lead_speed": [
+    14,
+    23
+  ],
+  "duration": 8,
+  "proxy_steps": 8,
+  "checkpoints": [
+    0,
+    20,
+    60,
+    120,
+    240
+  ],
+  "batch": 64,
+  "lr": 0.001,
+  "sgld": {
+    "beta": 0.08,
+    "gamma": 600,
+    "step": 0.0007,
+    "burn": 360,
+    "draws": 240,
+    "thin": 3,
+    "chains": 4,
+    "batch": 192
+  },
+  "weight_delta": 0.5,
+  "intervention_steps": 24,
+  "intervention_orders": 3,
+  "group_size": 5,
+  "sample_effect": 0.0001,
+  "screening": {
+    "min_g_sd": 0.002,
+    "min_g_s_rho": 0.3
+  }
+}

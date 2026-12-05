@@ -1,0 +1,14 @@
+{
+  "negative_aligned": 0,
+  "negative_n": 5,
+  "matched_aligned": 4,
+  "matched_n": 5,
+  "dataset_aligned_rate": 0.901123046875,
+  "matched_samples": [
+    "11114:15",
+    "11081:5",
+    "11019:5",
+    "11014:2",
+    "11051:4"
+  ]
+}

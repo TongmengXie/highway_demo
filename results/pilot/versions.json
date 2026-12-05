@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-4.18.0-553.182.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "torch": "2.6.0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "highway-env": "1.10.2",
+  "gymnasium": "1.0.0",
+  "pandas": "2.2.2",
+  "pygame": "2.6.1",
+  "matplotlib": "3.9.2"
+}

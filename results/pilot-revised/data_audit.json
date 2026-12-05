@@ -1,0 +1,41 @@
+{
+  "samples": 4096,
+  "episodes": 128,
+  "expert_training_collisions": 0,
+  "action_counts": [
+    678,
+    2876,
+    542
+  ],
+  "id_ranges": {
+    "gap": [
+      23,
+      44
+    ],
+    "closing": [
+      2,
+      8
+    ]
+  },
+  "ood_ranges": {
+    "gap": [
+      14.5,
+      22
+    ],
+    "closing": [
+      8.5,
+      11
+    ]
+  },
+  "finite_states": true,
+  "unique_ids": 4096,
+  "hazard_mask_counts": {
+    "100": 14,
+    "110": 8,
+    "111": 42
+  },
+  "nuisance_alignment": {
+    "correlated": 0.901123046875,
+    "uncorrelated": 0.509521484375
+  }
+}

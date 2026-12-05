@@ -1,0 +1,22 @@
+[
+  {
+    "checkpoint": 10,
+    "target_diagnostics": {
+      "rhat": 1.0059217053530216,
+      "ess": 330.66868261984615
+    },
+    "positive": 512,
+    "negative": 0,
+    "interval_crosses_zero": 0
+  },
+  {
+    "checkpoint": 80,
+    "target_diagnostics": {
+      "rhat": 1.0122991998585054,
+      "ess": 700.9871203310448
+    },
+    "positive": 480,
+    "negative": 32,
+    "interval_crosses_zero": 0
+  }
+]

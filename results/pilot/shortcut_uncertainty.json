@@ -1,0 +1,58 @@
+{
+  "correlated_brake_delta": {
+    "n": 64,
+    "mean": 0.501497259712778,
+    "interval": [
+      0.4482086364994757,
+      0.5554878350230864
+    ]
+  },
+  "correlated_G_delta": {
+    "n": 64,
+    "mean": 0.11615564201997586,
+    "interval": [
+      0.05959123393672599,
+      0.1833662724603073
+    ]
+  },
+  "uncorrelated_brake_delta": {
+    "n": 64,
+    "mean": -0.04169495453243144,
+    "interval": [
+      -0.04795022883772617,
+      -0.03524694982916117
+    ]
+  },
+  "uncorrelated_G_delta": {
+    "n": 64,
+    "mean": -0.004255738837628087,
+    "interval": [
+      -0.009313089489313597,
+      -0.00010136459604837201
+    ]
+  },
+  "paired_difference_in_absolute_brake_delta": {
+    "n": 64,
+    "mean": 0.4579807350819465,
+    "interval": [
+      0.40057232388280684,
+      0.5166532503193593
+    ]
+  },
+  "correlated_S_delta_reversed_minus_aligned": {
+    "n": 96,
+    "mean": -0.4895833333333333,
+    "interval": [
+      -0.59375,
+      -0.3854166666666667
+    ]
+  },
+  "uncorrelated_S_delta_reversed_minus_aligned": {
+    "n": 96,
+    "mean": -0.03125,
+    "interval": [
+      -0.07291666666666667,
+      0.0
+    ]
+  }
+}

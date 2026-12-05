@@ -1,0 +1,37 @@
+{
+  "bif": {
+    "trajectory_clusters": 39,
+    "conditional_spearman_interval": [
+      -0.28455472872526844,
+      0.44754840556465025
+    ]
+  },
+  "gradient": {
+    "trajectory_clusters": 39,
+    "conditional_spearman_interval": [
+      -0.09780344292033906,
+      0.624449919931215
+    ]
+  },
+  "tracin_cp": {
+    "trajectory_clusters": 39,
+    "conditional_spearman_interval": [
+      -0.2564517774782089,
+      0.5163006409076762
+    ]
+  },
+  "loss": {
+    "trajectory_clusters": 39,
+    "conditional_spearman_interval": [
+      -0.3366479626326048,
+      0.26299147855521027
+    ]
+  },
+  "random": {
+    "trajectory_clusters": 39,
+    "conditional_spearman_interval": [
+      -0.312105020817936,
+      0.2875923064323172
+    ]
+  }
+}

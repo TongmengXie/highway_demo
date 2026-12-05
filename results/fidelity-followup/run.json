@@ -1,0 +1,16 @@
+{
+  "source": "results/pilot-revised",
+  "stages": [
+    180,
+    600
+  ],
+  "deltas": [
+    0.25,
+    0.5
+  ],
+  "epochs": 2,
+  "orders": 4,
+  "updates_per_branch": 128,
+  "seed": 41,
+  "wall_seconds": 185.64798046695068
+}

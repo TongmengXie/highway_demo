@@ -1,0 +1,7 @@
+bank,outcome,metric,n,events,rho,low,high
+ood,Collision during a shifted test drive,Low commonality,96,23,-0.10503318444279937,-0.30322720657339886,0.09297483984698388
+ood,Collision during a shifted test drive,5-nearest-neighbour distance,96,23,0.23558161327876112,0.043194741260895085,0.4106433908253888
+ood,Collision during a shifted test drive,Inverse time to collision,96,23,0.29899049610519407,0.08068166424117212,0.4831009743915821
+hazard,Collision depends on the first action,Low commonality,64,22,-0.3349961542847329,-0.5597871600125867,-0.10994498241273905
+hazard,Collision depends on the first action,5-nearest-neighbour distance,64,22,0.4416511495658998,0.23073232330136886,0.612893990442351
+hazard,Collision depends on the first action,Inverse time to collision,64,22,0.8013831342929634,0.708104241715378,0.8508903863286746

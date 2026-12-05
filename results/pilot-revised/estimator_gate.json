@@ -1,0 +1,6 @@
+{
+  "pilot_only": true,
+  "clean_final_sampler_pass": true,
+  "all_clean_stages_sampler_pass": true,
+  "correlated_final_sampler_pass": true
+}

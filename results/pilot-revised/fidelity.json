@@ -1,0 +1,37 @@
+{
+  "bif": {
+    "spearman": 0.134068616182966,
+    "n": 48,
+    "n_above_threshold": 0,
+    "harmful_precision_at_k": 0.0,
+    "sign_agreement": null
+  },
+  "gradient": {
+    "spearman": 0.30845737312392796,
+    "n": 48,
+    "n_above_threshold": 0,
+    "harmful_precision_at_k": 0.0,
+    "sign_agreement": null
+  },
+  "tracin_cp": {
+    "spearman": 0.18063865530262666,
+    "n": 48,
+    "n_above_threshold": 0,
+    "harmful_precision_at_k": 0.0,
+    "sign_agreement": null
+  },
+  "loss": {
+    "spearman": -0.02499959344665868,
+    "n": 48,
+    "n_above_threshold": 0,
+    "harmful_precision_at_k": 0.0,
+    "sign_agreement": null
+  },
+  "random": {
+    "spearman": -0.04800806883119411,
+    "n": 48,
+    "n_above_threshold": 0,
+    "harmful_precision_at_k": 0.0,
+    "sign_agreement": null
+  }
+}

@@ -1,0 +1,13 @@
+# Linux x86_64 cluster runtime, Python 3.12.3.
+# Supplied by PyTorch/2.6.0-foss-2024a and matplotlib/3.9.2-gfbf-2024a:
+# torch==2.6.0
+# numpy==1.26.4
+# scipy==1.13.1
+# pandas==2.2.2
+# matplotlib==3.9.2
+# Install these wheels with --no-deps into the project overlay:
+cloudpickle==3.1.1
+farama-notifications==0.0.4
+gymnasium==1.0.0
+highway-env==1.10.2
+pygame==2.6.1
